@@ -27,7 +27,7 @@ Projects are ordered from **fundamentals to advanced**, so each one builds on th
 
 | # | Project | Level | Status |
 |---|---------|-------|--------|
-| 01 | [Basic Switch Configuration & LAN Setup](./01-basic-switch-configuration) | Beginner | ⬜ |
+| 01 | [Basic Switch Configuration & LAN Setup](./01-basic-switch-configuration) | Beginner | ✅ |
 | 02 | [IP Subnetting & VLSM Design](./02-subnetting-vlsm) | Beginner | ⬜ |
 | 03 | [Static & Default Routing](./03-static-default-routing) | Beginner | ⬜ |
 | 04 | [VLANs & 802.1Q Trunking](./04-vlans-trunking) | Beginner | ⬜ |
