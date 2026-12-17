@@ -1,0 +1,28 @@
+! SW1 - Cisco 2960 - Project 01: Basic Switch Configuration
+! Paste the output of "show running-config" here after building the lab.
+!
+hostname SW1
+!
+enable secret class
+!
+service password-encryption
+no ip domain-lookup
+!
+interface Vlan1
+ ip address 192.168.1.2 255.255.255.0
+ no shutdown
+!
+ip default-gateway 192.168.1.1
+!
+banner motd #Authorized access only. Violators will be prosecuted.#
+!
+line con 0
+ password cisco
+ logging synchronous
+ login
+!
+line vty 0 15
+ password cisco
+ login
+!
+end
